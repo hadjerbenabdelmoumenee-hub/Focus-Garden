@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Focus Garden</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <h1>Focus Garden</h1>
+        <p>Stay focused and watch your flower grow.</p>
+
+        <svg id="plant" viewBox="0 0 200 220" role="img" aria-label="A growing flower">
+            <line id="stem" x1="100" y1="180" x2="100" y2="180" />
+            <g id="leaves">
+                <ellipse cx="80" cy="135" rx="22" ry="9" transform="rotate(25 80 135)" />
+                <ellipse cx="120" cy="115" rx="22" ry="9" transform="rotate(-25 120 115)" />
+            </g>
+            <g id="flower">
+                <g id="petals">
+                    <circle cx="100" cy="42" r="18" />
+                    <circle cx="123" cy="59" r="18" />
+                    <circle cx="114" cy="86" r="18" />
+                    <circle cx="86" cy="86" r="18" />
+                    <circle cx="77" cy="59" r="18" />
+                </g>
+                <circle id="center" cx="100" cy="66" r="14" />
+            </g>
+            <path id="pot" d="M60 180 H140 L128 218 H72 Z" />
+        </svg>
+
+        <div id="time" role="timer">25:00</div>
+
+        <div class="choices">
+            <button data-minutes="0.17">10 sec demo</button>
+            <button data-minutes="5">5 min</button>
+            <button data-minutes="15">15 min</button>
+            <button data-minutes="25" class="active">25 min</button>
+        </div>
+
+        <input id="custom" type="number" min="1" max="180" placeholder="Or type your minutes (1 to 180)" aria-label="Custom minutes">
+        <input id="task" type="text" maxlength="40" placeholder="What are you working on?" aria-label="Your task">
+        <button id="start">Plant a seed</button>
+        <p id="message" role="status"></p>
+
+        <section id="break">
+            <h2>Take a break ☕</h2>
+            <div id="break-time" role="timer">05:00</div>
+            <div class="breaks">
+                <button data-break="5">5 min</button>
+                <button data-break="10">10 min</button>
+                <button data-break="15">15 min</button>
+                <button id="end-break" disabled>End break</button>
+            </div>
+            <p id="break-message" role="status">Stretch, drink water, rest your eyes.</p>
+        </section>
+
+        <section>
+            <h2>My garden (<span id="count">0</span>)</h2>
+            <ul id="garden"></ul>
+            <button id="clear">Clear garden</button>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
