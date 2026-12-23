@@ -15,6 +15,3 @@ HTML, CSS, JavaScript and SVG. No libraries.
 
 ## Run it
 Open `index.html` in your browser.
-
-## Note
-Created with help from an AI assistant.
